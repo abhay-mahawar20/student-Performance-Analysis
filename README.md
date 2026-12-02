@@ -5,6 +5,8 @@
 > ⚠️ **Important:** Is project ka poora dataset **SYNTHETIC (computer-generated)** hai. Isme koi real student ka data nahi hai. Saare results is nakli data ke hain, real-world ke nahi.
 
 ---
+**live link**
+https://student-performance-analysis-gxjhbzzhnovxk58czqjp2h.streamlit.app/
 
 ## 1. Project Introduction
 
