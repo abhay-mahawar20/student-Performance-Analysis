@@ -1,0 +1,20 @@
+ACADEMIC RISK SUMMARY (Synthetic Data)
+========================================
+             students  percent
+risk_level                    
+Low Risk          557    70.42
+Medium Risk       148    18.71
+High Risk          86    10.87
+
+RULES:
+                                                        rule  points
+                                        Attendance below 60%       2
+                              Attendance between 60% and 75%       1
+                                 Final marks below 40 (fail)       3
+                               Final marks between 40 and 50       1
+                                     Internal marks below 40       2
+                            Internal marks between 40 and 50       1
+Internal and previous marks both below 50 (consistently low)       1
+
+DISCLAIMER:
+These risk levels are academic SUPPORT INDICATORS based on simple, transparent rules. They are NOT definitive predictions about any student's future. A student flagged 'High Risk' needs timely guidance and support, not a label. Data used here is synthetic.

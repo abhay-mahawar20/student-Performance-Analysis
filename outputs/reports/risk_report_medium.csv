@@ -1,0 +1,149 @@
+student_id,student_name,department,semester,attendance,internal_marks,previous_marks,final_marks,risk_score,risk_level,risk_reasons
+STU0121,Diya Iyer,BCA,6,74.0,46.3,57.3,49.0,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0558,Manish Khan,BCA,5,78.8,49.2,44.5,43.4,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0600,Kavya Kapoor,B.Com,6,61.8,47.3,46.6,63.2,3,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0699,Meera Patel,BCA,6,98.1,48.1,44.8,47.0,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0762,Kunal Rao,BCA,1,58.0,63.4,71.4,49.3,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0717,Diya Kapoor,BCA,4,86.6,45.3,42.4,46.2,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0046,Neha Rao,BBA,5,78.6,48.4,48.3,43.4,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0575,Meera Sharma,BBA,5,58.1,57.9,57.8,42.2,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0613,Simran Verma,B.Sc IT,4,62.7,48.3,58.4,44.4,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0714,Diya Jain,BCA,6,68.7,48.8,52.9,48.6,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0036,Harsh Mishra,BBA,4,76.1,49.4,39.5,45.9,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0090,Vivaan Reddy,BBA,3,74.6,46.8,51.4,45.3,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0070,Ankit Mehta,B.Sc IT,5,67.9,45.7,44.3,50.9,3,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0674,Tanvi Agarwal,B.Sc IT,2,98.7,49.0,45.8,47.5,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0632,Diya Joshi,B.Com,2,81.5,43.8,42.6,42.2,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0097,Siddharth Saxena,BCA,6,59.7,59.8,63.7,49.1,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0643,Siddharth Yadav,BBA,6,83.7,46.4,38.0,49.7,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0688,Shreya Patel,B.Sc IT,5,68.0,49.9,46.7,52.9,3,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0692,Pooja Nair,B.Sc IT,5,64.0,49.6,61.6,47.0,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0702,Aditya Singh,B.Sc IT,2,85.4,46.7,45.3,44.0,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0331,Diya Thakur,B.Com,2,55.2,56.2,57.7,47.2,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0254,Arjun Reddy,B.Sc IT,6,66.6,42.9,50.1,49.9,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0793,Manish Malhotra,BBA,4,79.4,44.9,38.2,48.3,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0279,Sakshi Mishra,B.Com,5,92.7,41.9,31.6,40.7,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0269,Aarav Verma,B.Com,1,91.3,52.6,50.7,36.7,3,Medium Risk,Final marks below 40 (fail)
+STU0321,Riya Kapoor,BBA,5,78.6,49.4,49.3,42.9,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0305,Pooja Verma,B.Com,1,89.9,52.0,61.3,39.9,3,Medium Risk,Final marks below 40 (fail)
+STU0276,Aditya Chauhan,B.Sc IT,3,52.1,47.5,55.2,50.1,3,Medium Risk,Attendance below 60%; Internal marks between 40 and 50
+STU0383,Diya Agarwal,B.Sc IT,4,80.0,46.6,41.8,49.2,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0210,Mohit Saxena,BCA,2,68.7,44.7,50.7,41.0,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0149,Yash Khan,BBA,2,61.4,40.3,63.6,47.5,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0157,Rahul Saxena,BCA,1,76.9,59.1,52.1,35.5,3,Medium Risk,Final marks below 40 (fail)
+STU0735,Vikram Bansal,BBA,1,56.5,47.8,58.9,52.3,3,Medium Risk,Attendance below 60%; Internal marks between 40 and 50
+STU0209,Vivaan Das,BBA,5,63.4,45.9,56.1,48.1,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0224,Anjali Jain,B.Com,3,55.2,69.4,81.8,46.6,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0354,Tanvi Kapoor,BA,5,64.5,46.4,54.2,42.0,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0392,Nikhil Singh,B.Com,6,69.5,47.0,53.4,47.1,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0194,Neha Gupta,B.Sc IT,4,67.2,44.5,47.0,52.9,3,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0174,Riya Nair,BA,5,73.4,46.2,58.3,48.1,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0177,Rahul Joshi,B.Sc IT,4,76.1,44.6,48.3,45.1,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0454,Sahil Gupta,B.Sc IT,4,60.1,43.3,52.2,46.7,3,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50; Internal marks between 40 and 50
+STU0451,Arjun Patel,BA,1,57.8,53.8,59.1,45.4,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0417,Nikhil Malhotra,BCA,5,75.0,45.4,46.6,41.5,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0535,Nikhil Saxena,B.Com,4,80.6,38.4,45.3,54.6,3,Medium Risk,Internal marks below 40; Consistently low internal and previous marks
+STU0487,Ankit Jain,BBA,2,85.0,45.8,45.8,49.8,3,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0463,Isha Pandey,B.Com,4,56.5,55.0,61.6,44.6,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0516,Rohan Iyer,BA,4,50.1,50.6,59.0,45.9,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0257,Riya Verma,BCA,6,59.0,48.5,58.7,60.9,3,Medium Risk,Attendance below 60%; Internal marks between 40 and 50
+STU0502,Nisha Saxena,BCA,6,59.3,51.7,56.8,48.1,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0504,Aditya Chauhan,BA,3,58.1,55.9,63.8,44.6,3,Medium Risk,Attendance below 60%; Final marks between 40 and 50
+STU0601,Aman Agarwal,BCA,6,73.2,52.4,45.6,43.6,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0083,Ananya Patel,B.Sc IT,3,65.9,55.1,51.7,47.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0763,Mohit Singh,BBA,5,73.7,52.3,48.9,49.6,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0029,Aman Agarwal,BCA,6,76.3,48.5,53.1,45.0,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0030,Isha Joshi,BBA,3,52.0,59.2,72.1,51.4,2,Medium Risk,Attendance below 60%
+STU0049,Komal Agarwal,BA,1,68.0,60.4,61.2,45.7,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0720,Kritika Pandey,BA,4,66.0,51.3,53.4,43.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0745,Vikram Agarwal,B.Sc IT,2,45.3,60.0,85.2,60.3,2,Medium Risk,Attendance below 60%
+STU0730,Aditya Agarwal,BBA,1,75.0,49.7,63.2,40.5,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0724,Nisha Chauhan,BCA,6,73.2,51.2,54.8,44.5,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0039,Arjun Pandey,BCA,6,73.1,53.1,42.1,47.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0042,Diya Sharma,BCA,1,63.5,53.1,53.3,44.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0043,Sneha Sharma,BBA,1,68.6,51.7,54.4,42.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0034,Pranav Yadav,B.Sc IT,2,66.1,56.4,58.0,45.2,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0652,Aditi Patel,B.Sc IT,5,46.7,75.9,81.5,61.8,2,Medium Risk,Attendance below 60%
+STU0626,Manish Kapoor,BCA,2,67.9,68.7,60.3,48.1,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0098,Aditya Rao,B.Sc IT,4,57.5,69.9,74.9,66.0,2,Medium Risk,Attendance below 60%
+STU0093,Deepak Jain,BCA,1,72.1,55.7,39.5,48.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0627,Anjali Gupta,B.Sc IT,5,67.7,60.6,55.7,46.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0074,Kunal Patel,BCA,4,61.0,50.0,54.8,45.0,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0663,Aarav Nair,BBA,5,55.5,70.1,80.6,61.0,2,Medium Risk,Attendance below 60%
+STU0685,Nisha Reddy,BCA,4,77.2,48.3,61.6,49.4,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0694,Ankit Mehta,BBA,2,83.1,49.8,57.8,47.9,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0058,Anjali Jain,B.Sc IT,4,59.6,64.6,73.3,57.0,2,Medium Risk,Attendance below 60%
+STU0683,Rahul Joshi,BBA,2,62.3,54.8,54.0,46.1,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0642,Nisha Joshi,BCA,4,78.1,48.0,48.8,54.5,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0638,Neha Singh,BBA,1,73.3,56.9,56.9,48.1,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0634,Aditya Gupta,BA,4,60.9,53.4,59.7,47.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0641,Meera Nair,BBA,4,39.1,56.8,63.1,53.3,2,Medium Risk,Attendance below 60%
+STU0037,Arjun Kapoor,BBA,1,82.2,45.9,48.2,56.1,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0710,Harsh Mehta,BA,6,61.6,61.8,58.1,49.7,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0709,Rahul Rao,B.Com,4,79.8,40.6,43.0,52.8,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0707,Pooja Pandey,B.Com,1,65.2,54.1,74.6,49.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0066,Riya Patel,B.Sc IT,4,63.6,60.2,61.6,40.7,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0118,Riya Das,B.Com,2,58.7,65.3,73.4,60.7,2,Medium Risk,Attendance below 60%
+STU0117,Simran Malhotra,BBA,1,75.6,47.8,42.9,55.1,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0128,Vikram Jain,B.Sc IT,4,69.5,67.9,69.5,48.5,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0566,Divya Chauhan,BCA,1,65.2,66.5,56.1,48.9,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0572,Sakshi Verma,BCA,5,50.2,54.2,61.5,55.2,2,Medium Risk,Attendance below 60%
+STU0583,Manish Saxena,B.Sc IT,3,65.0,49.6,61.1,51.3,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0101,Neha Malhotra,BA,3,68.3,62.4,74.7,46.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0099,Aman Sharma,BA,5,65.4,51.0,44.8,42.0,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0114,Sakshi Agarwal,BA,4,73.9,51.1,49.7,48.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0589,Siddharth Rao,BCA,3,77.1,44.8,50.6,45.9,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0181,Ananya Nair,BCA,6,47.0,54.8,63.4,62.0,2,Medium Risk,Attendance below 60%
+STU0428,Komal Jain,BBA,5,58.4,58.1,74.6,50.9,2,Medium Risk,Attendance below 60%
+STU0425,Diya Chauhan,BBA,4,73.6,50.1,45.7,47.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0427,Manish Reddy,B.Sc IT,2,77.1,47.9,37.8,51.8,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0170,Kavya Jain,B.Sc IT,5,54.8,59.1,98.0,76.8,2,Medium Risk,Attendance below 60%
+STU0422,Deepak Saxena,BCA,6,48.9,59.1,71.2,70.1,2,Medium Risk,Attendance below 60%
+STU0134,Pranav Patel,BCA,5,74.8,49.4,54.9,51.3,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0132,Divya Saxena,BCA,5,84.6,48.2,48.9,57.0,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0506,Neha Pandey,B.Sc IT,5,56.1,60.5,68.6,62.8,2,Medium Risk,Attendance below 60%
+STU0144,Ananya Nair,BA,6,49.4,62.3,79.8,53.2,2,Medium Risk,Attendance below 60%
+STU0518,Priya Jain,BCA,1,63.8,48.2,60.3,51.5,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0533,Harsh Singh,BA,3,69.1,55.2,57.3,49.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0527,Pooja Chauhan,BBA,4,59.9,64.7,77.3,59.0,2,Medium Risk,Attendance below 60%
+STU0493,Shreya Reddy,B.Com,3,80.4,49.1,61.7,43.2,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0477,Siddharth Kapoor,BA,2,67.8,66.3,75.3,49.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0498,Anjali Kapoor,BBA,4,67.7,49.0,57.4,52.3,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0497,Sahil Kapoor,BCA,1,58.9,65.9,81.8,68.4,2,Medium Risk,Attendance below 60%
+STU0458,Ankit Agarwal,BBA,2,67.7,50.9,55.2,49.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0162,Sneha Reddy,BCA,4,55.4,75.5,79.0,65.0,2,Medium Risk,Attendance below 60%
+STU0154,Riya Patel,B.Sc IT,1,69.9,47.2,54.0,52.2,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0151,Divya Kapoor,B.Com,2,44.7,75.3,79.0,66.3,2,Medium Risk,Attendance below 60%
+STU0150,Ankit Singh,BBA,3,66.1,56.9,59.7,42.6,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0520,Sakshi Nair,BCA,2,63.1,56.9,62.7,45.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0179,Pooja Thakur,BBA,6,71.8,41.6,61.6,51.2,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0395,Kunal Verma,BBA,3,67.4,49.2,62.7,51.4,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0187,Arjun Reddy,BBA,6,68.3,63.0,56.9,42.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0418,Sakshi Pandey,BCA,4,70.2,51.1,59.5,45.5,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0399,Karan Malhotra,B.Sc IT,4,64.8,57.1,56.8,49.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0445,Karan Iyer,BA,3,57.3,69.4,78.9,56.7,2,Medium Risk,Attendance below 60%
+STU0450,Nisha Reddy,BBA,4,49.6,51.5,64.8,51.1,2,Medium Risk,Attendance below 60%
+STU0439,Komal Mehta,B.Com,6,49.8,65.5,76.4,63.6,2,Medium Risk,Attendance below 60%
+STU0440,Sneha Thakur,B.Sc IT,6,87.6,49.8,49.1,52.8,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0444,Ankit Khan,BA,6,84.8,44.6,50.3,40.4,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0377,Divya Das,BBA,2,67.3,52.3,56.2,41.1,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0371,Shreya Kapoor,BBA,4,72.9,51.0,53.3,46.3,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0311,Vivaan Verma,BCA,4,78.5,47.2,54.8,42.4,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50
+STU0356,Sneha Pandey,BA,6,45.5,60.3,66.2,55.4,2,Medium Risk,Attendance below 60%
+STU0346,Isha Nair,BA,5,63.0,52.0,53.9,43.2,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0298,Anjali Iyer,BCA,2,61.7,46.0,61.2,50.1,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0213,Deepak Patel,B.Sc IT,4,63.9,45.9,59.6,53.8,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0217,Rohan Thakur,B.Sc IT,1,79.4,49.6,43.0,55.9,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0220,Karan Jain,B.Com,4,53.9,53.5,63.6,50.8,2,Medium Risk,Attendance below 60%
+STU0328,Isha Sharma,B.Sc IT,4,54.0,65.3,70.6,53.3,2,Medium Risk,Attendance below 60%
+STU0284,Yash Saxena,B.Sc IT,3,71.9,49.7,64.4,56.9,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0289,Diya Kapoor,B.Sc IT,1,74.6,47.1,66.5,53.6,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0272,Rohan Pandey,BBA,4,56.3,51.4,55.6,53.2,2,Medium Risk,Attendance below 60%
+STU0241,Sneha Mehta,BCA,3,62.3,48.4,53.7,54.5,2,Medium Risk,Attendance between 60% and 75%; Internal marks between 40 and 50
+STU0239,Rohan Singh,B.Sc IT,6,73.3,56.0,43.1,47.6,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0273,Manish Pandey,BA,2,51.5,55.3,80.7,57.1,2,Medium Risk,Attendance below 60%
+STU0230,Mohit Sharma,BBA,2,69.3,62.2,74.4,47.4,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0792,Arjun Malhotra,B.Sc IT,4,71.7,50.9,48.4,49.8,2,Medium Risk,Attendance between 60% and 75%; Final marks between 40 and 50
+STU0002,Ankit Mishra,BCA,4,58.9,64.9,87.4,53.4,2,Medium Risk,Attendance below 60%
+STU0011,Kunal Das,BCA,2,90.4,47.2,45.4,54.5,2,Medium Risk,Internal marks between 40 and 50; Consistently low internal and previous marks
+STU0788,Mohit Nair,BCA,6,76.1,41.4,50.5,48.2,2,Medium Risk,Final marks between 40 and 50; Internal marks between 40 and 50

@@ -1,0 +1,55 @@
+DATA CLEANING REPORT (Synthetic Dataset)
+============================================================
+Raw shape: 825 rows x 14 columns
+
+[1] MISSING VALUES (cleaning se pehle)
+                  missing_count  missing_percent
+internal_marks               27             3.27
+previous_marks               26             3.15
+sleep_hours                  26             3.15
+attendance                   25             3.03
+age                          24             2.91
+gender                       24             2.91
+assignment_score             24             2.91
+study_hours                  24             2.91
+internet_access              24             2.91
+final_marks                   6             0.73
+
+[2] INCORRECT VALUES (valid range se bahar)
+{'age': 2, 'study_hours': 3, 'attendance': 5, 'sleep_hours': 2, 'final_marks': 3}
+
+[3] DUPLICATES: 25 exact duplicate rows aur 0 duplicate student_id hataye.
+[4] Incorrect values ko NaN bana diya (aage impute honge).
+[5] final_marks missing/invalid wali 9 rows drop ki (target ko kabhi impute nahi karte).
+
+[6] MISSING VALUE TREATMENT
+   age               :  25 missing -> median (20.00) se bhare
+   study_hours       :  27 missing -> median (3.50) se bhare
+   attendance        :  28 missing -> median (76.10) se bhare
+   assignment_score  :  24 missing -> median (52.20) se bhare
+   internal_marks    :  24 missing -> median (59.10) se bhare
+   previous_marks    :  24 missing -> median (61.60) se bhare
+   sleep_hours       :  26 missing -> median (6.90) se bhare
+   gender            :  24 missing -> mode (Male) se bhare
+   internet_access   :  24 missing -> mode (Yes) se bhare
+
+[7] OUTLIER REPORT (IQR method, capping se pehle)
+          column    Q1   Q3   IQR  lower_fence  upper_fence  outlier_count
+             age 19.00 21.0  2.00        16.00        24.00              0
+     study_hours  2.60  4.4  1.80        -0.10         7.10             12
+      attendance 68.00 82.9 14.90        45.65       105.25              8
+assignment_score 44.65 60.4 15.75        21.03        84.02              3
+  internal_marks 51.80 65.7 13.90        30.95        86.55              5
+  previous_marks 53.30 71.1 17.80        26.60        97.80              3
+     sleep_hours  6.20  7.5  1.30         4.25         9.45             10
+     final_marks 48.40 60.9 12.50        29.65        79.65             10
+
+Capping sirf in columns par ki: ['study_hours', 'sleep_hours', 'age']
+Chart saved: outputs/charts/00_outliers_before_after.png
+
+[8] FEATURE ENGINEERING: engagement_score, sleep_category, attendance_band, performance_category, result, marks_improvement
+
+[10] DATA VALIDATION
+   PASS: koi missing, duplicate ya out-of-range value nahi bachi.
+
+Final cleaned shape: 791 rows x 20 columns

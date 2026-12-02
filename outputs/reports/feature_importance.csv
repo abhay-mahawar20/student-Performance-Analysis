@@ -1,0 +1,12 @@
+feature,importance,std
+previous_marks,0.2735,0.0411
+study_hours,0.1105,0.0164
+internal_marks,0.0977,0.0223
+assignment_score,0.0681,0.0112
+department,0.0376,0.017
+attendance,0.0226,0.0088
+sleep_hours,0.0114,0.0037
+semester,0.0092,0.0022
+gender,-0.0007,0.0035
+internet_access,-0.0038,0.0059
+age,-0.0053,0.0039

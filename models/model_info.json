@@ -1,0 +1,69 @@
+{
+  "best_model": "Linear Regression",
+  "features": [
+    "age",
+    "semester",
+    "study_hours",
+    "attendance",
+    "assignment_score",
+    "internal_marks",
+    "previous_marks",
+    "sleep_hours",
+    "gender",
+    "internet_access",
+    "department"
+  ],
+  "target": "final_marks",
+  "metrics": {
+    "MAE": 4.2934,
+    "MSE": 29.897,
+    "RMSE": 5.4678,
+    "R2": 0.6433,
+    "CV_R2": 0.6861
+  },
+  "train_rows": 632,
+  "test_rows": 159,
+  "sklearn_version": "1.9.1",
+  "departments": [
+    "B.Com",
+    "B.Sc IT",
+    "BA",
+    "BBA",
+    "BCA"
+  ],
+  "input_ranges": {
+    "age": [
+      18.0,
+      22.0
+    ],
+    "semester": [
+      1.0,
+      6.0
+    ],
+    "study_hours": [
+      0.5,
+      7.1000000000000005
+    ],
+    "attendance": [
+      38.3,
+      100.0
+    ],
+    "assignment_score": [
+      20.1,
+      87.8
+    ],
+    "internal_marks": [
+      25.3,
+      91.1
+    ],
+    "previous_marks": [
+      21.6,
+      98.0
+    ],
+    "sleep_hours": [
+      4.25,
+      9.45
+    ]
+  },
+  "data_note": "Trained on SYNTHETIC data only."
+}
